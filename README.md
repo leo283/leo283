@@ -1,11 +1,9 @@
 ## Hi there 👋
-
+## I'm Leo
 ### Welcome to my profile! ⚡
 Here you have some of my work
 
-|<!--->|<!--->|
-|-|-|
-| [some dotfiles for linux](https://github.com/leo283/Linux-dot-files) | [Run chatgpt using OpenAI's API](https://github.com/leo283/chatsito) |
+ ## [some dotfiles for linux](https://github.com/leo283/Linux-dot-files)
 
 
 <!--
